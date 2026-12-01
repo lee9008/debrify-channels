@@ -19,24 +19,16 @@ https://tvsen6.aynaott.com/cnn/index.m3u8
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="亚洲新闻台" group-title="国际新闻",亚洲新闻台
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
-#EXTINF:-1 tvg-name="央视纪录频道" group-title="国际新闻",央视纪录频道
-https://xykt-fix.github.io/Y77.m3u8
 #EXTINF:-1 tvg-name="TVB News Channel" group-title="港澳台",TVB News Channel
 http://r.jdshipin.com/CkuBd
 #EXTINF:-1 group-title="港澳台",TVBS新闻
 http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 #EXTINF:-1 group-title="港澳台",香港-HOY资讯台
 https://cdn.qd.je/163189/hoy78
-#EXTINF:-1 group-title="港澳台",香港-NOW新闻台
-https://cdn.qd.je/163189/now
 #EXTINF:-1 group-title="港澳台",东森超视
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 #EXTINF:-1 tvg-name="MovieSphere AU" group-title="港澳台",MovieSphere AU
 https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-name="民视第一" group-title="港澳台",民视第一
-https://hami.gxdx.org/hami/1535.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1 tvg-name="民视台湾" group-title="港澳台",民视台湾
-https://hami.gxdx.org/hami/1579.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1 tvg-name="天映经典" group-title="港澳台" tvg-id="368371" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%98%A0%E7%BB%8F%E5%85%B8.png",天映经典
 https://cdn.qd.je/163189/ccm2
 #EXTINF:-1 tvg-name="天映频道" group-title="港澳台" tvg-id="1298" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A4%A9%E6%98%A0%E9%A2%91%E9%81%93.png",天映频道
